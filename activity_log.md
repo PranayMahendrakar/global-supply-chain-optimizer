@@ -4,3 +4,4 @@
 - [2026-03-07T13:47:21Z] docs: improve inline documentation
 - [2026-03-07T09:35:10Z] chore: remove deprecated API calls
 - [2026-03-07T13:26:31Z] docs: update README with usage examples
+- [2026-03-07T13:02:23Z] chore: update dependencies to latest versions
