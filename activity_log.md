@@ -6,3 +6,4 @@
 - [2026-03-07T13:26:31Z] docs: update README with usage examples
 - [2026-03-07T13:02:23Z] chore: update dependencies to latest versions
 - [2026-03-07T10:31:51Z] docs: improve inline documentation
+- [2026-03-07T15:32:43Z] perf: optimize loop for better performance
